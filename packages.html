@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Packages | Meridian Sol Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Meridian Sol</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="packages.html" class="active">Packages</a></li>
+                <li><a href="booking.html" class="">Book Now</a></li>
+                <li><a href="gallery.html" class="">Gallery</a></li>
+                <li><a href="contact.html" class="">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Exclusive Luxury Journeys</h2>
+
+        <table style="width: 100%; border-collapse: collapse; margin-top: 30px; background-color: white; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);">
+            <caption style="font-size: 1.5em; margin-bottom: 15px; color: var(--color-tertiary);">Our Curated Portfolio (Final Price Calculated Dynamically)</caption>
+            <thead>
+                <tr style="background-color: var(--color-light-accent);">
+                    <th style="padding: 15px; border: 1px solid var(--color-light-accent); text-align: left;">Destination</th>
+                    <th style="padding: 15px; border: 1px solid var(--color-light-accent); text-align: left;">Duration</th>
+                    <th style="padding: 15px; border: 1px solid var(--color-light-accent); text-align: left;">Base Price</th>
+                    <th style="padding: 15px; border: 1px solid var(--color-light-accent); text-align: left;">Season</th>
+                    <th style="padding: 15px; border: 1px solid var(--color-light-accent); text-align: left;">Final Price</th> 
+                </tr>
+            </thead>
+            <tbody id="packages-table-body">
+                </tbody>
+        </table>
+
+        <p style="text-align: center; margin-top: 40px; font-style: italic;">
+            Prices shown in the "Final Price" column includes seasonal and duration-based surcharges.
+        </p>
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="booking.html" class="btn-primary">Inquire About a Package</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meridian Sol. Luxury Travel Redefined.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

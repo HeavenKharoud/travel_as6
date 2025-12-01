@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curated Gallery | Meridian Sol Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Meridian Sol</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="packages.html" class="">Packages</a></li>
+                <li><a href="booking.html" class="">Book Now</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html" class="">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>A Glimpse of Exclusivity</h2>
+
+        <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+            
+            <figure style="margin: 0; padding: 10px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
+                <img 
+                    src="images/greece.jpg" 
+                    alt="A luxurious villa overlooking the Aegean Sea" 
+                    data-large="images/greece.jpg" 
+                    data-alt="Santorini Luxury Villa"
+                    data-title="The Azure Coast: Private terraces and endless horizons."
+                    width="400" height="300" style="width: 100%; height: auto; object-fit: cover; border-radius: 5px; cursor: pointer;">
+                <figcaption style="text-align: center; margin-top: 10px; font-style: italic; color: var(--color-text-dark);">
+                    The Azure Coast (Click to view large)
+                </figcaption>
+            </figure>
+
+            <figure style="margin: 0; padding: 10px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
+                <img 
+                    src="images/safari.jpg" 
+                    alt="Two safari jeeps watching elephants at sunset" 
+                    data-large="images/safari.jpg" 
+                    data-alt="Botswana Sunset Safari"
+                    data-title="African Wilderness: Exclusive access to the Big Five."
+                    width="400" height="300" style="width: 100%; height: auto; object-fit: cover; border-radius: 5px; cursor: pointer;">
+                <figcaption style="text-align: center; margin-top: 10px; font-style: italic; color: var(--color-text-dark);">
+                    African Wilderness (Click to view large)
+                </figcaption>
+            </figure>
+
+            <figure style="margin: 0; padding: 10px; background-color: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
+                <img 
+                    src="images/himalaya.jpg" 
+                    alt="A peaceful mountain monastery in the Himalayas" 
+                    data-large="images/himalaya.jpg" 
+                    data-alt="Bhutanese Monastery"
+                    data-title="Himalayan Retreat: Wellness and tranquility at high altitude."
+                    width="400" height="300" style="width: 100%; height: auto; object-fit: cover; border-radius: 5px; cursor: pointer;">
+                <figcaption style="text-align: center; margin-top: 10px; font-style: italic; color: var(--color-text-dark);">
+                    Himalayan Retreat (Click to view large)
+                </figcaption>
+            </figure>
+        </div>
+    </main>
+    
+    <div id="imageModal" style="display: none; position: fixed; z-index: 1000; padding-top: 50px; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.9);">
+        <span id="closeModal" style="position: absolute; top: 15px; right: 35px; color: #f1f1f1; font-size: 40px; font-weight: bold; transition: 0.3s; cursor: pointer;">&times;</span>
+        <div style="margin: auto; display: block; width: 80%; max-width: 700px;">
+            <img id="modalImage" style="width: 100%; height: auto; display: block; border-radius: 8px;">
+            <div id="modalCaption" style="margin: auto; display: block; width: 80%; max-width: 700px; text-align: center; color: #ccc; padding: 10px 0;"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Meridian Sol. Luxury Travel Redefined.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

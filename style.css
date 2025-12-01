@@ -1,0 +1,98 @@
+/* Import the luxury-chic script font (substitute for Sloop Script Pro) */
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Goudy+Bookletter+1911&display=swap');
+
+/* Color Variables for easy modification later (Assignment 6 prep) */
+:root {
+    --color-primary: #F3EBD8; /* Yucca White - Background */
+    --color-secondary: #F297A0; /* Primrose Garden - Accent/Buttons */
+    --color-tertiary: #B6BB79; /* Lime Lollipop - Secondary Accent/Details */
+    --color-light-accent: #F9D0CE; /* Pinktone - Subtle Boxes/Borders */
+    --color-text-dark: #2E0D14; /* Used from last assignment's dark color for contrast */
+    --font-script: 'Allura', cursive; /* The luxury font */
+    --font-serif: 'Goudy Bookletter 1911', serif; /* Elegant, readable text font */
+}
+
+/* General Styling for Luxury Look */
+body {
+    font-family: var(--font-serif);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-primary);
+    color: var(--color-text-dark);
+}
+
+/* Header & Navigation for specifics*/
+header {
+    background-color: var(--color-light-accent);
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo h1 {
+    font-family: var(--font-script); /* Apply the script font to the logo */
+    font-size: 3.5em;
+    color: var(--color-tertiary); /* Secondary accent for luxury */
+    text-align: center;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav a {
+    color: var(--color-text-dark);
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 5px 10px;
+    transition: all 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover, nav a.active {
+    color: var(--color-secondary);
+    border-bottom: 2px solid var(--color-tertiary);
+}
+
+/* Main Content Area */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    font-family: var(--font-script);
+    font-size: 3em;
+    text-align: center;
+    color: var(--color-secondary);
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--color-light-accent);
+    padding-bottom: 10px;
+}
+
+/* Buttons and Links */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-tertiary);
+}
